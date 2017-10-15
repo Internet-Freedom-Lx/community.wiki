@@ -1,5 +1,5 @@
-# My menu
-* [Home][home]
+# Sidebar
+* [Home](Organizing-Events)
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
