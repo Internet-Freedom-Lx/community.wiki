@@ -1,7 +1,7 @@
-* **[[Home]]**
-* **[[Insect Species Guides]]**
- * _[[Cricket]]_
- * _[[Mealworm |Mealworm Index]]_
+**[[Home]]**
+**[[Topics Covered]]**
+ * _[[Privacy]]_
+ * _[[Sharing |Mealworm Index]]_
  * _[[Palm weevil]]_
  * _[[Black soldier fly| Black soldier fly index]]_
  * _[[Silkworm]]_
