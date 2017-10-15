@@ -1,0 +1,1 @@
+![cc0](https://licensebuttons.net/p/zero/1.0/80x15.png)  To the extent possible under law, Internet Freedom Wiki has waived all copyright and related or neighboring rights to Internet Freedom Wiki.
