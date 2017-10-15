@@ -1,5 +1,6 @@
 # Sidebar
-* [Home](Organizing-Events)
+[Home](Organizing-Events)
+
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
